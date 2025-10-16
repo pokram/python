@@ -5,9 +5,13 @@
 # teisendame eurodesse
 # väljastame tulemuse
 
+# Esimene versioon
+
 eek = input('EEK:')
 eur = int(eek) / 15.6466
 print('EUR:', round(eur, 2))
+
+# Teine versioon
 
 """ eek = float(input('Sisesta EEK: '))
 eur = round(eek / 15.6466, 2)
