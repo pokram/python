@@ -1,3 +1,3 @@
 Õppisin python algtaset. Muutujaid, sisendit (input()), väljastust (print()) 
 ja tingimuslauseid (if, elif, else). 
-Samuti tõeväärtus tabelit.
+Samuti tõeväärtustabelit.
